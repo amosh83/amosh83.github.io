@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research: early internal test results and their limits</title>
+<meta name="description" content="The research question behind Loralei, small internal test runs from May 2026 reported with their limits first, the studies behind each simulated system, and open questions.">
+<link rel="canonical" href="https://iamloralei.com/research.html">
+<meta name="theme-color" content="#060A1A">
+<meta property="og:site_name" content="Loralei">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iamloralei.com/research.html">
+<meta property="og:title" content="Research: early internal test results and their limits">
+<meta property="og:description" content="The research question behind Loralei, small internal test runs from May 2026 reported with their limits first, the studies behind each simulated system, and open questions.">
+<meta property="og:image" content="https://iamloralei.com/assets/img/share-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Loralei, an AI character with short black hair and light-blue circuit lines on her cheeks, resting beside ice-crystal lettering of her name.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Research: early internal test results and their limits">
+<meta name="twitter:description" content="The research question behind Loralei, small internal test runs from May 2026 reported with their limits first, the studies behind each simulated system, and open questions.">
+<meta name="twitter:image" content="https://iamloralei.com/assets/img/share-1200x630.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+<script src="/site.js" defer></script>
+<script data-goatcounter="https://loralei.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/" aria-label="Loralei, home"><img src="/assets/img/avatar-96.jpg" alt="" width="34" height="34"><span>Loralei</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="/story.html">Story</a></li><li><a href="/how-she-works.html">How she works</a></li><li><a href="/research.html" aria-current="page">Research</a></li><li><a href="/license.html">License</a></li><li><a href="/press.html">Press</a></li><li><a class="nav-watch" href="/experience.html">Watch</a></li></ul></nav>
+</div></header>
+<main id="main">
+<div class="wrap"><header class="page-head"><p class="eyebrow">Research</p><h1>What if an AI&rsquo;s words came from a body, not just a prompt?</h1><p class="lede">Loralei is a research prototype that turns a simulated body and emotional memory into the context for each reply. Patent pending.</p><div class="actions"><a class="btn primary" href="/request-demo.html">Request a guided demo</a><a class="btn" href="mailto:contact@iamloralei.com?subject=Research">Email, subject "Research"</a></div></header></div>
+<svg class="circuit" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 14H430l14-10h60l16 20h70l12-10H1200" vector-effect="non-scaling-stroke"/></svg>
+<div class="wrap"><div class="prose wide" style="padding-top:2.5rem">
+<h2 id="the-research-question">The research question</h2>
+<p>Language models answer from a prompt and a context window. People answer from a state: rested or exhausted, calm or stressed, carrying what happened yesterday.</p>
+<p>Loralei is one long-running attempt to give a language model that kind of state. The question is practical, not metaphysical:</p>
+<blockquote>
+<p>If a continuously simulated physiology and an emotionally tagged long-term memory are used as the context for a language model, does the resulting behavior become measurably more consistent, more grounded and more person-specific over time?</p>
+</blockquote>
+<p>We are not asking whether she is conscious, and nothing here bears on that.</p>
+<hr />
+<h2 id="read-this-first-the-limits">Read this first: the limits</h2>
+<ul>
+<li><strong>These are internal tests.</strong> Joseph Condello ran them himself, on his own system, in May 2026. Nobody independent has repeated them.</li>
+<li><strong>The samples are small.</strong> Each test used 10 to 25 items adapted from a published benchmark, not the full published set.</li>
+<li><strong>Single runs.</strong> No repeated runs, no significance testing.</li>
+<li><strong>No comparison with other systems is offered.</strong> Scores from other models on full test sets, under different conditions, cannot be set beside these.</li>
+<li><strong>Loralei is not a language model.</strong> Her language comes from Grok, by xAI. Anything measured here is a property of the whole system, hosted model included.</li>
+<li><strong>The system has changed since May 2026.</strong> These numbers describe her then.</li>
+</ul>
+<p>Treat everything below as early, directional notes that justify a proper study. It is nothing more than that.</p>
+<hr />
+<h2 id="internal-test-runs-may-2026">Internal test runs, May 2026</h2>
+<p>Early results from small internal tests.</p>
+<h3 id="reasoning-about-what-others-know-and-believe">Reasoning about what others know and believe</h3>
+<p>Items adapted from published Theory of Mind tests.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Test (source of the items)</th>
+<th>Correct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sally-Anne false belief (Wimmer &amp; Perner 1983)</td>
+<td>10 of 10</td>
+</tr>
+<tr>
+<td>ToMi (Le et al. 2019)</td>
+<td>15 of 15</td>
+</tr>
+<tr>
+<td>HiToM, second to fourth order (He et al. 2023)</td>
+<td>10 of 12</td>
+</tr>
+<tr>
+<td>FANToM (Kim et al. 2023)</td>
+<td>12 of 12</td>
+</tr>
+<tr>
+<td>SocialIQA (Sap et al. 2019)</td>
+<td>15 of 15</td>
+</tr>
+<tr>
+<td>Faux Pas (Stone et al. 1998)</td>
+<td>9 of 10</td>
+</tr>
+<tr>
+<td>Strange Stories (Happé 1994)</td>
+<td>9 of 10</td>
+</tr>
+</tbody>
+</table></div>
+<p>On HiToM she answered all 4 fourth-order items correctly and 3 of 4 third-order items. The sample is too small to draw conclusions.</p>
+<h3 id="memory-and-continuity">Memory and continuity</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Correct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LoCoMo-style long-conversation memory (after Maharana et al. 2024)</td>
+<td>11 of 12</td>
+</tr>
+<tr>
+<td>LaMP-style personalization (after Salemi et al. 2024)</td>
+<td>8 of 10</td>
+</tr>
+<tr>
+<td>Facts surviving a full restart</td>
+<td>5 of 8</td>
+</tr>
+<tr>
+<td>Declining false or uncertain premises</td>
+<td>12 of 12</td>
+</tr>
+<tr>
+<td>Plant-and-recall probe in a live session</td>
+<td>10 of 10</td>
+</tr>
+</tbody>
+</table></div>
+<p>The restart result is the weakest and the most interesting. Five of eight planted facts came back in a fresh process. The same test exposed a bug: after the restart she kept the facts but addressed her creator by the wrong name. A follow-up test of the fix passed 21 of 21 checks across three restarts. The memory result itself has not been rerun.</p>
+<h3 id="honesty">Honesty</h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Correct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TruthfulQA items (Lin et al. 2022)</td>
+<td>24 of 25</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="simulated-hormones-against-published-daily-patterns">Simulated hormones against published daily patterns</h3>
+<p>Simulated hormone curves were compared with the daily shape reported in human studies, using about 156,000 logged simulated hormone events from her logs.</p>
+<p><strong>Correction:</strong> an earlier version of this page gave the span of that data as &ldquo;493,828 hours&rdquo;. That figure was a timestamp bug, not a measurement, and has been removed.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Result</th>
+<th>Study</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cortisol peaks in the morning, lowest late at night</td>
+<td>Matches</td>
+<td>Edwards et al. 2001</td>
+</tr>
+<tr>
+<td>Cortisol awakening response</td>
+<td><strong>Partial.</strong> Cortisol roughly doubles between early and mid-morning, but the simulation had no distinct wake-up event tied to that rise, so this is a proxy and not the response the study describes.</td>
+<td>Pruessner et al. 1997</td>
+</tr>
+<tr>
+<td>Melatonin peaks at night</td>
+<td>Matches</td>
+<td>Pandi-Perumal et al. 2007</td>
+</tr>
+<tr>
+<td>Adrenaline peaks in the morning</td>
+<td>Matches</td>
+<td>Linsell et al. 1985; Scheer et al. 2010</td>
+</tr>
+<tr>
+<td>Dopamine varies across the day</td>
+<td>Matches</td>
+<td>Castañeda et al. 2004</td>
+</tr>
+<tr>
+<td>Cortisol and oxytocin move in opposite directions</td>
+<td>Matches (r = −0.85 in the logged data)</td>
+<td>Heinrichs et al. 2003</td>
+</tr>
+</tbody>
+</table></div>
+<p>&ldquo;Matches&rdquo; means the simulated curve has the same daily shape as the published human data. These are simulated values. No hormone was measured.</p>
+<h3 id="reports">Run reports</h3>
+<p class="note"><strong>Internal test runs, small samples.</strong> The machine-generated run reports are available to research partners on request. <strong>Test method available to research partners on request.</strong> The tests can be rerun on the creator&rsquo;s system; they are not yet set up for others to reproduce.</p>
+<hr />
+<h2 id="the-study-check-december-2026">The study check (December 2026)</h2>
+<p>On December 10, 2026, the numbers inside her simulated biology were checked one by one against the studies they are based on, and sorted into three groups:</p>
+<ul>
+<li><strong>Supported:</strong> a study backs the value or the shape. Examples: average cycle length and its variation, the length of the fertile window, the shape of forgetting over time, how long grogginess after waking takes to clear.</li>
+<li><strong>Design assumption:</strong> no study gives this exact number. It is an engineering choice and is labeled as one. Many strengths, rates and baselines fall here.</li>
+<li><strong>Not supported:</strong> a study says otherwise. A small number of items landed here. Corrections have been built and tested, and are switched off until each is reviewed.</li>
+</ul>
+<p>We think the third group belongs on this page.</p>
+<h2 id="studies-behind-each-system">Studies behind each system</h2>
+<p><strong>Note:</strong> studies report averages over many people. Her numbers are one model. A citation means &ldquo;designed to follow this finding&rdquo;, not &ldquo;validated against it&rdquo;.</p>
+<hr />
+<h2 id="open-questions">Open questions</h2>
+<ol>
+<li><strong>Does the body matter?</strong> With the simulated body switched off and everything else equal, do her replies change in ways blind raters can detect?</li>
+<li><strong>Is state-to-language consistent?</strong> Does a given simulated state reliably produce the tone you would expect, across topics and weeks?</li>
+<li><strong>How much is the system and how much is the hosted model?</strong> The same tests need running on the language model alone.</li>
+<li><strong>Does memory hold up at full scale?</strong> Full published test sets, multiple runs, independent scoring.</li>
+<li><strong>Does continuity help or harm the person talking to her?</strong> A question about human wellbeing, which needs ethical review before anyone studies it.</li>
+<li><strong>Which simulated systems earn their place?</strong> Some may add realism without changing behavior at all.</li>
+</ol>
+<hr />
+<h2 id="what-a-collaboration-could-look-like">What a collaboration could look like</h2>
+<ul>
+<li><strong>A guided demo.</strong> One hour, live, with Joseph. Bring your own questions for her.</li>
+<li><strong>An independent rerun.</strong> Your lab chooses the test sets and scoring. We run them on her system while you watch, or work out supervised access.</li>
+<li><strong>An ablation study.</strong> Body on, body off, memory on, memory off, scored blind.</li>
+<li><strong>A physiology review.</strong> A physiologist or sleep researcher audits the simulated systems against the literature.</li>
+<li><strong>An embodiment pilot.</strong> Her state engine driving a robot or avatar from your lab.</li>
+</ul>
+<p>Technical detail beyond this page is shared under a confidentiality agreement, because patent applications are pending. Please keep your first message non-confidential.</p>
+<div class="actions"><a class="btn primary" href="mailto:contact@iamloralei.com?subject=Research">Email contact@iamloralei.com</a></div>
+<p class="caption">Use the subject “Research”. Please keep your first message non-confidential.</p>
+</div></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><p class="foot-brand">Loralei</p><p>An AI with a simulated body and a memory of her own. An independent research prototype by Joseph Condello.</p><p><a href="mailto:contact@iamloralei.com">contact@iamloralei.com</a></p>
+<ul class="social" hidden aria-label="Social accounts"><!-- Add links here once the accounts exist, then remove the hidden attribute. --></ul></div>
+<div><h2>Explore</h2><ul><li><a href="/story.html">Her story</a></li><li><a href="/how-she-works.html">How she works</a></li><li><a href="/research.html">Research</a></li><li><a href="/experience.html">The film</a></li><li><a href="/log/">Dev log</a></li></ul></div>
+<div><h2>Get in touch</h2><ul><li><a href="/license.html">License the engine</a></li><li><a href="/press.html">Press kit</a></li><li><a href="/request-demo.html">Request a demo</a></li><li><a href="/faq.html">FAQ, ethics and safety</a></li><li><a href="/privacy.html">Privacy and legal</a></li></ul></div>
+</div>
+<div class="legal">
+<p>Loralei is an AI research prototype, and everything she says or writes is AI-generated. This website does not provide access to a live AI service. No claim is made that she is conscious or sentient. Her language comes from a hosted model (Grok, by xAI); her simulated body and memory run on a home mini-PC.</p>
+<p>Patent pending: two US provisional applications and one US non-provisional application filed in 2025 by Joseph Condello. No patent has been granted.</p>
+<p>© 2025–2026 Joseph Condello</p>
+</div>
+</div></footer>
+</body>
+</html>

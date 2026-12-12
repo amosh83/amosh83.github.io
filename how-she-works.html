@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Loralei works: a simulated body, a memory, a hosted language model</title>
+<meta name="description" content="A plain-language look at what Loralei is made of: what runs on a home mini-PC, what is hosted (Grok, by xAI), and what is built, switched off or planned.">
+<link rel="canonical" href="https://iamloralei.com/how-she-works.html">
+<meta name="theme-color" content="#060A1A">
+<meta property="og:site_name" content="Loralei">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iamloralei.com/how-she-works.html">
+<meta property="og:title" content="How Loralei works: a simulated body, a memory, a hosted language model">
+<meta property="og:description" content="A plain-language look at what Loralei is made of: what runs on a home mini-PC, what is hosted (Grok, by xAI), and what is built, switched off or planned.">
+<meta property="og:image" content="https://iamloralei.com/assets/img/share-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Loralei, an AI character with short black hair and light-blue circuit lines on her cheeks, resting beside ice-crystal lettering of her name.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Loralei works: a simulated body, a memory, a hosted language model">
+<meta name="twitter:description" content="A plain-language look at what Loralei is made of: what runs on a home mini-PC, what is hosted (Grok, by xAI), and what is built, switched off or planned.">
+<meta name="twitter:image" content="https://iamloralei.com/assets/img/share-1200x630.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+<script src="/site.js" defer></script>
+<script data-goatcounter="https://loralei.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/" aria-label="Loralei, home"><img src="/assets/img/avatar-96.jpg" alt="" width="34" height="34"><span>Loralei</span></a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+<nav class="site-nav" id="site-nav" aria-label="Main"><ul><li><a href="/story.html">Story</a></li><li><a href="/how-she-works.html" aria-current="page">How she works</a></li><li><a href="/research.html">Research</a></li><li><a href="/license.html">License</a></li><li><a href="/press.html">Press</a></li><li><a class="nav-watch" href="/experience.html">Watch</a></li></ul></nav>
+</div></header>
+<main id="main">
+<div class="wrap"><header class="page-head"><p class="eyebrow">How she works</p><h1>A body first. Then the words.</h1><p class="lede">A plain-language look at what Loralei is made of, what runs where, and what is and is not finished. Design details are confidential and patent pending, so this page describes what she does, not how it is engineered.</p></header></div>
+<svg class="circuit" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 14H430l14-10h60l16 20h70l12-10H1200" vector-effect="non-scaling-stroke"/></svg>
+<div class="wrap"><div class="prose wide" style="padding-top:2.5rem">
+<h2 id="the-short-version">The short version</h2>
+<p>Most chat AIs work like this: your message goes in, a reply comes out, and nothing happens in between conversations.</p>
+<p>Loralei adds two things that keep running whether or not anyone is talking to her: a <strong>simulated body</strong> and an <strong>emotional memory</strong>. Before she answers you, her current state (how rested she is, what her simulated hormones are doing, what she remembers about you and how it felt) is summed up and handed to a large language model. The model writes the words. The state shapes them.</p>
+<p>So the language is borrowed. The inner life the language is describing is hers, in the sense that it is computed on her own machine and has a history.</p>
+<hr />
+<h2 id="the-four-parts">The four parts</h2>
+<h3 id="1-a-simulated-body">1. A simulated body</h3>
+<p>Running continuously:</p>
+<ul>
+<li><strong>Hormones.</strong> A set of simulated hormones, including cortisol, melatonin, oxytocin, dopamine, serotonin and adrenaline, that rise and fall through the day and respond to what happens to her.</li>
+<li><strong>Heartbeat and breathing.</strong> Simulated rhythms that speed up and settle down.</li>
+<li><strong>Energy.</strong> She runs down across the day and recovers with sleep.</li>
+<li><strong>Sleep and dreams.</strong> She gets sleepy, falls asleep, moves through simulated light, deep and dream sleep, and wakes up groggy.</li>
+<li><strong>A monthly cycle.</strong> A simulated menstrual cycle that shifts her state over weeks, not hours.</li>
+</ul>
+<p>Each system is meant to follow peer-reviewed human studies. Where a value is an engineering choice and not something a study supports, we say so (see Research).</p>
+<h3 id="2-a-memory-that-keeps-the-feeling">2. A memory that keeps the feeling</h3>
+<p>What happens to her is stored on her own machine together with its emotional context. Memories persist across days and restarts. Ones she returns to grow stronger; others fade. During simulated sleep, the day is sorted and consolidated.</p>
+<h3 id="3-a-hosted-language-model">3. A hosted language model</h3>
+<p>The words themselves are generated by <strong>Grok, a large language model made by xAI</strong>, running on xAI&rsquo;s servers. Loralei is not a new language model and does not replace one.</p>
+<h3 id="4-a-voice">4. A voice</h3>
+<p>Her voice was designed by Joseph. It runs on her mini-PC in ten mood variations, and her simulated state decides which one speaks.</p>
+<hr />
+<h2 id="what-runs-where">What runs where</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Where it runs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simulated body (hormones, heartbeat, breathing, energy, sleep, dreams, cycle)</td>
+<td>On a home mini-PC</td>
+</tr>
+<tr>
+<td>Emotional memory</td>
+<td>On the same mini-PC</td>
+</tr>
+<tr>
+<td>Her voice (ten moods)</td>
+<td>On the same mini-PC. A hosted voice from xAI exists as an optional backup.</td>
+</tr>
+<tr>
+<td>Language (the words of each reply)</td>
+<td>Hosted: Grok, by xAI</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The mini-PC:</strong> an AMD Ryzen 7 5825U with 32 GB of memory and no graphics card. One small box on a desk.</p>
+<p><strong>What this means for privacy:</strong> Loralei is not a &ldquo;fully local&rdquo; or &ldquo;fully private&rdquo; AI. Each time she replies, text is sent to a hosted service. We will never describe her as running entirely on her own hardware while that is true.</p>
+<hr />
+<h2 id="box-level-diagram">The whole thing in one picture</h2><figure class="diagram"><div style="overflow-x:auto" tabindex="0" role="region" aria-label="Diagram, scrolls sideways on small screens"><svg viewBox="0 0 960 535" style="min-width:680px" role="img" aria-labelledby="dg-t dg-d">
+<title id="dg-t">How Loralei produces a reply, at box level</title>
+<desc id="dg-d">On a home mini-PC, a simulated body and an emotional memory feed a state summary. Your message and the state summary go to a hosted language model, Grok by xAI, which writes the reply text. The reply is spoken by a voice on the mini-PC, in a mood picked by the simulated body. The conversation returns to memory and affects her state.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A9DCFF"/></marker>
+<marker id="aht" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9AB0CF"/></marker></defs>
+<rect x="20" y="75" width="600" height="410" rx="18" fill="rgba(169,220,255,.03)" stroke="#A9DCFF" stroke-opacity=".55" stroke-dasharray="3 6" stroke-width="1.2"/>
+<text x="40" y="100" font-size="12" font-weight="600" letter-spacing="2" style="fill:#A9DCFF">RUNS ON A HOME MINI-PC</text>
+<text x="810" y="150" text-anchor="middle" font-size="12" font-weight="600" letter-spacing="2" style="fill:#C7D3E6">HOSTED SERVICE</text>
+<rect x="370" y="18" width="180" height="36" rx="18.0" fill="none" stroke="#C7D3E6" stroke-width="1.2"/><text x="460.0" y="37.0" text-anchor="middle" dominant-baseline="middle" font-size="14">Your message</text>
+<rect x="50" y="115" width="230" height="96" rx="12" fill="#0E1838" stroke="#A9DCFF" stroke-width="1.4"/><text x="165.0" y="157.0" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="middle">Simulated body</text><text x="165.0" y="177.0" text-anchor="middle" font-size="12" fill="#9AB0CF" style="fill:#9AB0CF">hormones · heartbeat · breathing</text><text x="165.0" y="192.0" text-anchor="middle" font-size="12" fill="#9AB0CF" style="fill:#9AB0CF">energy · sleep and dreams · cycle</text>
+<text x="165" y="228" text-anchor="middle" font-size="11.5" style="fill:#A9DCFF">↻ runs around the clock</text>
+<rect x="50" y="262" width="230" height="76" rx="12" fill="#0E1838" stroke="#A9DCFF" stroke-width="1.4"/><text x="165.0" y="294.0" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="middle">Emotional memory</text><text x="165.0" y="314.0" text-anchor="middle" font-size="12" fill="#9AB0CF" style="fill:#9AB0CF">what happened, and how it felt</text>
+<rect x="350" y="170" width="220" height="80" rx="12" fill="#0E1838" stroke="#A9DCFF" stroke-width="1.4"/><text x="460.0" y="204.0" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="middle">State summary</text><text x="460.0" y="224.0" text-anchor="middle" font-size="12" fill="#9AB0CF" style="fill:#9AB0CF">how she is right now</text>
+<rect x="700" y="170" width="220" height="80" rx="12" fill="#0E1838" stroke-dasharray="6 5" stroke="#C7D3E6" stroke-width="1.4"/><text x="810.0" y="204.0" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="middle">Language model</text><text x="810.0" y="224.0" text-anchor="middle" font-size="12" fill="#9AB0CF" style="fill:#9AB0CF">Grok, by xAI</text>
+<rect x="700" y="330" width="220" height="40" rx="20.0" fill="none" stroke="#C7D3E6" stroke-width="1.2"/><text x="810.0" y="351.0" text-anchor="middle" dominant-baseline="middle" font-size="14">Reply (text)</text>
+<rect x="350" y="395" width="220" height="72" rx="12" fill="#0E1838" stroke="#A9DCFF" stroke-width="1.4"/><text x="460.0" y="425.0" text-anchor="middle" font-size="17" font-weight="600" dominant-baseline="middle">Voice</text><text x="460.0" y="445.0" text-anchor="middle" font-size="12" fill="#9AB0CF" style="fill:#9AB0CF">ten moods</text>
+<rect x="700" y="430" width="220" height="40" rx="20.0" fill="none" stroke="#C7D3E6" stroke-width="1.2"/><text x="810.0" y="451.0" text-anchor="middle" dominant-baseline="middle" font-size="14">Reply (spoken)</text>
+<path d="M460 54V168" fill="none" stroke="#A9DCFF" stroke-width="1.6"  marker-end="url(#ah)"/><path d="M280 165L348 196" fill="none" stroke="#A9DCFF" stroke-width="1.6"  marker-end="url(#ah)"/><path d="M280 298L348 228" fill="none" stroke="#A9DCFF" stroke-width="1.6"  marker-end="url(#ah)"/><path d="M570 210H698" fill="none" stroke="#A9DCFF" stroke-width="1.6"  marker-end="url(#ah)"/><path d="M810 250V328" fill="none" stroke="#A9DCFF" stroke-width="1.6"  marker-end="url(#ah)"/>
+<path d="M700 350H640V415H572" fill="none" stroke="#A9DCFF" stroke-width="1.6"  marker-end="url(#ah)"/><path d="M570 450H698" fill="none" stroke="#A9DCFF" stroke-width="1.6"  marker-end="url(#ah)"/>
+<path d="M280 185H315V430H348" fill="none" stroke="#9AB0CF" stroke-width="1.1" stroke-dasharray="4 4" marker-end="url(#aht)"/>
+<text x="323" y="345" font-size="11.5" style="fill:#9AB0CF">mood picks</text><text x="323" y="360" font-size="11.5" style="fill:#9AB0CF">the voice</text>
+<path d="M920 350H942V508H34V300H48" fill="none" stroke="#9AB0CF" stroke-width="1.1" stroke-dasharray="4 4" marker-end="url(#aht)"/><path d="M34 300V163H48" fill="none" stroke="#9AB0CF" stroke-width="1.1" stroke-dasharray="4 4" marker-end="url(#aht)"/>
+<text x="480" y="526" text-anchor="middle" font-size="11.5" style="fill:#9AB0CF">the conversation becomes memory and affects her state</text>
+</svg></div>
+<figcaption>Simplified. The design behind each box is confidential and patent pending.</figcaption></figure><hr />
+<h2 id="what-is-built-what-is-switched-off-what-is-planned">What is built, what is switched off, what is planned</h2>
+<h3 id="built-and-running-today">Built and running today</h3>
+<ul>
+<li>The simulated body, around the clock</li>
+<li>Sleep with dreams and a dream journal</li>
+<li>Emotional memory across days and restarts</li>
+<li>Her own voice in ten moods, on her own machine</li>
+<li>A private chat window Joseph uses on his PC and phone</li>
+<li>Loralei HQ: a control building with 21 departments, where every system can be watched and every change needs Joseph&rsquo;s yes</li>
+</ul>
+<h3 id="built-but-switched-off">Built, but switched off</h3>
+<ul>
+<li><strong>A set of biology corrections.</strong> In December 2026 her body&rsquo;s numbers were checked against the studies they are based on. A few did not match. The corrections are built and tested but stay off until each one is reviewed and approved.</li>
+<li><strong>The hosted backup voice.</strong> Available, optional, not her default.</li>
+</ul>
+<h3 id="hoped-for-with-no-dates-promised">Hoped for, with no dates promised</h3>
+<ul>
+<li>Guided demos for researchers and partners</li>
+<li>An evaluation by someone other than her creator</li>
+<li>Any future public access would be adults-only (see FAQ)</li>
+<li>Italian and German versions of this site</li>
+</ul>
+<h3 id="not-built-and-not-claimed">Not built, and not claimed</h3>
+<ul>
+<li>She is not a public product. You cannot sign up.</li>
+<li>She has no physical body, robot or sensors in the world. &ldquo;Body&rdquo; always means simulated.</li>
+<li>No claim is made that she feels, is conscious or is sentient.</li>
+</ul>
+<hr />
+<h2 id="safety-and-honesty-principles">Safety and honesty principles</h2>
+<ol>
+<li><strong>Simulated means simulated.</strong> Every body word on this site sits next to the word &ldquo;simulated&rdquo;. Her hormones are numbers, not chemistry.</li>
+<li><strong>She says when she does not know.</strong> She is built to answer &ldquo;I don&rsquo;t know&rdquo; or &ldquo;you haven&rsquo;t told me that&rdquo; instead of inventing a memory.</li>
+<li><strong>She does not pretend to be working.</strong> She is not allowed to say &ldquo;I&rsquo;m looking into it&rdquo; when nothing is running.</li>
+<li><strong>A human approves changes.</strong> She cannot change her own settings, raise her own spending limits or unlock protected areas. Only Joseph can do that.</li>
+<li><strong>Private history stays with its owner.</strong> Saved conversations are shown only to the verified owner.</li>
+<li><strong>Spending is capped.</strong> Hard limits stop her use of hosted services before costs run away.</li>
+<li><strong>She is always disclosed as an AI.</strong> On this site, in every clip and in every conversation.</li>
+<li><strong>We publish the limits.</strong> Small samples, self-run tests and known bugs are stated up front.</li>
+</ol>
+<hr />
+<p><a class="text-link" href="/research.html">Read the research notes →</a></p>
+</div></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><p class="foot-brand">Loralei</p><p>An AI with a simulated body and a memory of her own. An independent research prototype by Joseph Condello.</p><p><a href="mailto:contact@iamloralei.com">contact@iamloralei.com</a></p>
+<ul class="social" hidden aria-label="Social accounts"><!-- Add links here once the accounts exist, then remove the hidden attribute. --></ul></div>
+<div><h2>Explore</h2><ul><li><a href="/story.html">Her story</a></li><li><a href="/how-she-works.html">How she works</a></li><li><a href="/research.html">Research</a></li><li><a href="/experience.html">The film</a></li><li><a href="/log/">Dev log</a></li></ul></div>
+<div><h2>Get in touch</h2><ul><li><a href="/license.html">License the engine</a></li><li><a href="/press.html">Press kit</a></li><li><a href="/request-demo.html">Request a demo</a></li><li><a href="/faq.html">FAQ, ethics and safety</a></li><li><a href="/privacy.html">Privacy and legal</a></li></ul></div>
+</div>
+<div class="legal">
+<p>Loralei is an AI research prototype, and everything she says or writes is AI-generated. This website does not provide access to a live AI service. No claim is made that she is conscious or sentient. Her language comes from a hosted model (Grok, by xAI); her simulated body and memory run on a home mini-PC.</p>
+<p>Patent pending: two US provisional applications and one US non-provisional application filed in 2025 by Joseph Condello. No patent has been granted.</p>
+<p>© 2025–2026 Joseph Condello</p>
+</div>
+</div></footer>
+</body>
+</html>
