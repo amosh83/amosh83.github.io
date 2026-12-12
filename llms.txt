@@ -1,6 +1,6 @@
 # Loralei
 
-> Loralei (spelled L-O-R-A-L-E-I, not Lorelei) is an independent AI research prototype built solo by Joseph Condello, a self-taught developer in Pennsylvania, USA, since 2025. She combines a hosted large language model (Grok, by xAI) with a simulated body (hormones, heartbeat, breathing, energy, sleep with dreams, menstrual cycle), persistent emotional memory and her own voice, which run on a home mini-PC. The simulated body state and her memories are turned into context for each reply. Loralei is not a public service. No claim is made that she is conscious or sentient. The engine is patent pending (two US provisional applications and one US non-provisional application, filed 2025); no patent has been granted.
+> Loralei (spelled L-O-R-A-L-E-I, not Lorelei) is an independent AI research prototype built solo by Joseph Condello, a self-taught developer in Pennsylvania, USA, since 2025. She combines a hosted large language model (Grok, by xAI) with a simulated body (hormones, heartbeat, breathing, energy, sleep with dreams, menstrual cycle), persistent emotional memory and her own voice, which run on a home mini-PC. The simulated body state and her memories are turned into context for each reply. Loralei is not a public service. No claim is made that she is conscious or sentient. Patent pending: two US provisional applications and one US non-provisional application filed in 2025 by Joseph Condello. No patent has been granted.
 
 ## Key facts
 
