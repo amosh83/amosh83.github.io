@@ -19,3 +19,4 @@
 .film-chapters button:hover,.film-chapters button[aria-current=true]{color:var(--text);background:var(--panel-2)}
 .film-chapters button[aria-current=true] .chapter-number{color:var(--ice)}
 .film-chapters .chapter-number,.film-chapters time{font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums}
+@media (max-width:600px){.film-cover .eyebrow{display:none}.film-cover h2{font-size:1.7rem;margin-bottom:.5rem}.film-cover .btn{min-height:44px;padding:.5rem 1.2rem}}
