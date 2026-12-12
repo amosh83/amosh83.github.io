@@ -192,7 +192,7 @@ p{margin:0 0 1.1em}
 /* film teaser */
 .film-teaser{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-strong);min-height:clamp(20rem,52vw,32rem);display:grid;place-items:center;text-align:center;isolation:isolate}
 .film-teaser img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.film-teaser::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(6,10,26,.55),rgba(6,10,26,.9));z-index:-1}
+.film-teaser::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,rgba(6,10,26,.74),rgba(6,10,26,.92));z-index:-1}
 .film-teaser h2{font-size:clamp(2.4rem,7vw,5rem);margin-bottom:.3em}
 .film-teaser .inner{padding:2rem var(--pad)}
 
