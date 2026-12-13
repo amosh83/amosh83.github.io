@@ -63,6 +63,7 @@ p{margin:0 0 1.1em}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:4rem;gap:1rem}
 .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--text);font:500 1.5rem/1 var(--serif);letter-spacing:.16em;text-transform:uppercase}
 .brand img{width:34px;height:34px;border-radius:50%;border:1px solid var(--line-strong);object-fit:cover}
+.brand .tm{font-size:.42em;letter-spacing:0;vertical-align:super;margin-left:.15em;font-family:var(--sans,system-ui);font-weight:400}
 .site-nav ul{list-style:none;display:flex;gap:clamp(.9rem,2.2vw,1.9rem);margin:0;padding:0;align-items:center}
 .site-nav a{color:var(--silver);text-decoration:none;font-size:.94rem;padding:.5rem 0;display:block;border-bottom:1px solid transparent}
 .site-nav a:hover,.site-nav a[aria-current=page]{color:var(--text);border-bottom-color:var(--ice)}
